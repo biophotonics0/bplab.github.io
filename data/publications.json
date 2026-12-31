@@ -1,78 +1,530 @@
 {
   "items": [
-    { "num": 74, "year": 2026, "authors": "G. Yu et al.", "title": "Stretchable electronic skin for human–robot interaction using chitosan–glycerol substrate upcycled from exoskeletons of Tenebrio molitor larvae", "journal": "Scientific Reports, 2026. (Accepted for publication)", "badge": "Accepted" },
-    { "num": 73, "year": 2026, "authors": "K. Eom and K. M. Byun*", "title": "Advanced non-invasive brain neuromodulation: A comprehensive review of electric, magnetic, ultrasonic, and optical modalities", "journal": "Biomedical Engineering Letters 16(5), 1095-1116, July 13, 2026." },
-    { "num": 72, "year": 2026, "authors": "H. J. Kwon, H. Son, S. H. Choi*, and K. M. Byun*", "title": "Synergistic combination of convective self-assembly and hollow core fiber for sensitive SERS detection of glucose molecules", "journal": "Biomedical Optics Express 17(6), 3016-3025, June 1, 2026." },
-    { "num": 71, "year": 2026, "authors": "M. C. R. Ebner, S.-W. Kim, G. Yu, E. Ackah, H.-W. Jeong, K. M. Byun*, Y.-S. Seok, and S. H. Choi*", "title": "Design and fabrication of a chitosan-based diaphragm digital stethoscope for heart sound acquisition", "journal": "Micromachines 17(5), 555, April 30, 2026." },
-    { "num": 70, "year": 2026, "authors": "J. W. Ahn, G. Y. Yu, S.-W. Kim, Y.-S. Seok, K. M. Byun*, and S. H. Choi*", "title": "A Cheonjiin layout mental speller: Developing a simple and cost-effective EEG-based brain–computer interface system", "journal": "Sensors 26(7), 2265, April 7, 2026." },
-    { "num": 69, "year": 2025, "authors": "W. Kim, W. J. Kim, H. Lee, G.-J. Lee, K. M. Byun, T. Joo, Y.-H. Kim*, S. W. Moon*, and S. Choi*", "title": "Spontaneous formation of plasmonic nanoparticles by transition metal dischalcogenides for SERS biosensing with deep learning analysis", "journal": "Sensors and Actuators B: Chemical 441, 138056, October 15, 2025." },
-    { "num": 68, "year": 2025, "authors": "S. N. Paing, F. Zaman, J. Rehman, K. M. Byun, J. Cho, T. Q. Duong, and H. Shin*", "title": "Counterfactual quantum protocols for dialogue, teleportation, and comparison", "journal": "IEEE Transactions on Communications 73(2), 874-888, February 1, 2025." },
-    { "num": 67, "year": 2024, "authors": "E. E. Nettey-Oppong, A. Ali*, J. Ahn, R. Muhammad, H. J. Lee, H.-W. Jeong, K. M. Byun*, and S. H. Choi*", "title": "Development of a 3D printing-enabled cost-effective multimodal Raman probe with high signal-to-noise ratio Raman spectrum measurements", "journal": "ACS Omega 9(42), 42822-42838, September 20, 2024.", "badge": "Cover Image" },
-    { "num": 66, "year": 2024, "authors": "H. J. Kwon, Y. J. Cho, K. M. Yuk, J. Lee, S. H. Choi*, and K. M. Byun*", "title": "Development of nanogap-rich hybrid gold nanostructures by use of two non-lithographic deposition techniques for a sensitive and reliable SERS biosensor", "journal": "Biomedical Engineering Letters 14(4), 859-866, May 29, 2024." },
-    { "num": 65, "year": 2023, "authors": "R. Muhammad, K. T. Htun, E. E. Nettey-Oppong, A. Ali, D. K. Jeon, H. W. Jeong, K. M. Byun*, and S. H. Choi*", "title": "Pulse oximetry imaging system using spatially uniform dual wavelength illumination", "journal": "Sensors 23(7), 3723, April 4, 2023." },
-    { "num": 64, "year": 2023, "authors": "E. Effah, E. E. Nettey-Oppong, A. Ali, K. M. Byun*, and S. H. Choi*", "title": "Tunable metasurfaces based on mechanically deformable polymeric substrates", "journal": "Photonics 10(2), 119, January 23, 2023." },
-    { "num": 63, "year": 2022, "authors": "T. Kang, Y. Cho, K. M. Yuk, C. Y. Yu, S. H. Choi*, and K. M. Byun*", "title": "Fabrication and characterization of novel silk fiber-optic SERS sensor with uniform assembly of gold nanoparticles", "journal": "Sensors 22(22), 9012, November 21, 2022." },
-    { "num": 62, "year": 2022, "authors": "A. Ali, E. E. Nettey-Oppong, E. Effah, C. Y. Yu, R. Muhammad, T. A. Soomro, K. M. Byun*, and S. H. Choi*", "title": "Miniaturized Raman instruments for SERS-based point-of-care testing on respiratory viruses", "journal": "Biosensors-Basel 12(8), 590, August 2, 2022." },
-    { "num": 61, "year": 2022, "authors": "J. H. Choi, M. Choi, T. S. Ho, S. Kim, S. Choi, S. H. Choi*, and K. M. Byun*", "title": "Biological SERS-active sensor platform based on flexible silk fibroin film and gold nanoislands", "journal": "Optics Express 30(5), 7782-7792, February 28, 2022." },
-    { "num": 60, "year": 2021, "authors": "J. H. Choi, M. Choi, T. Kang, T. S. Ho, S. H. Choi*, and K. M. Byun*", "title": "Combination of porous silk fibroin substrate and gold nanocracks as a novel SERS platform for a high-sensitivity biosensor", "journal": "Biosensors-Basel 11(11), 441, November 6, 2021." },
-    { "num": 59, "year": 2021, "authors": "M. Choi, T. Kang, S. H. Choi, and K. M. Byun*", "title": "Dual modal plasmonic substrates based on convective self-assembly technique for enhancement in SERS and LSPR detection", "journal": "Optics Express 29(4), 6179-6187, February 15, 2021." },
-    { "num": 58, "year": 2020, "authors": "M. Choi, S. Kim, S. H. Choi, H.-H. Park*, and K. M. Byun*", "title": "Highly reliable SERS substrate based on plasmonic hybrid coupling between gold nanoislands and periodic nanopillar arrays", "journal": "Optics Express 28(3), 3598-3606, February 1, 2020." },
-    { "num": 57, "year": 2019, "authors": "S. H. Choi and K. M. Byun*", "title": "Naturally occurring order-disorder duality in photonic structures of the Haliotis fulgens abalone shell", "journal": "Optical Materials Express 9(5), 2206-2215, May 1, 2019." },
-    { "num": 56, "year": 2019, "authors": "N.-H. Kim, M. Choi, T. W. Kim, W. Choi, S. Y. Park, and K. M. Byun*", "title": "Sensitivity and stability enhancement of surface plasmon resonance biosensor based on a large-area Ag/MoS2 substrate", "journal": "Sensors 19(8), 1894, April 21, 2019." },
-    { "num": 55, "year": 2018, "authors": "K. Eom, K. M. Byun, S. B. Jun, S. J. Kim, and J. Lee*", "title": "Theoretical study on gold nanorod-enhanced near-infrared neural stimulation", "journal": "Biophysical Journal 115(8), 1481-1497, October 16, 2018." },
-    { "num": 54, "year": 2018, "authors": "N.-H. Kim, S. Kim, M. Choi, H.-H. Park, N. H. Kim, S. Y. Park, K. M. Byun*, and S. Y. Lee*", "title": "Combination of periodic hybrid nanopillar arrays and gold nanorods for improving detection performance of surface-enhanced Raman spectroscopy", "journal": "Sensors and Actuators B: Chemical 258, 18-24, April 1, 2018." },
-    { "num": 53, "year": 2018, "authors": "S. H. Choi, K. M. Byun, and Y. L. Kim*", "title": "Lasing interactions disclose hidden modes of necklace states in the Anderson localized regime", "journal": "ACS Photonics 5(3), 881-889, March 1, 2018." },
-    { "num": 52, "year": 2018, "authors": "J. M. Kim, S. Kim, S. W. Hwang, C. Kim, D. H. Shin, J. H. Kim, C. W. Jang, S. S. Kang, E. Hwang, S.-H. Choi*, S. H. El-Gohary, and K. M. Byun", "title": "Strong enhancement of emission efficiency in GaN light-emitting diodes by plasmon-coupled light amplification of graphene", "journal": "Nanotechnology 29(5), 055201, February 2, 2018." },
-    { "num": 51, "year": 2017, "authors": "S. Kim, S. H. Lee, S. Y. Min, K. M. Byun*, and S. Y. Lee*", "title": "Dual modal cancer detection based on optical pH sensing and Raman spectroscopy", "journal": "Journal of Biomedical Optics 22(10), 105002, October 12, 2017." },
-    { "num": 50, "year": 2017, "authors": "K. Eom, S. Hwang, S. Yun, K. M. Byun*, S. B. Jun*, and S. J. Kim*", "title": "Photothermal activation of astrocyte cells using localized surface plasmon resonance of gold nanorods", "journal": "Journal of Biophotonics 10(4), 486-493, April 1, 2017." },
-    { "num": 49, "year": 2017, "authors": "S. Kim, K. M. Byun*, and S. Y. Lee*", "title": "Influence of water content on Raman spectroscopy characterization of skin sample", "journal": "Biomedical Optics Express 8(2), 1130-1138, February 1, 2017." },
-    { "num": 48, "year": 2016, "authors": "S. H. El-Gohary, M. Choi, Y. L. Kim*, and K. M. Byun*", "title": "Dispersion curve engineering of TiO2/silver hybrid substrates for enhanced surface plasmon resonance detection", "journal": "Sensors 16(9), 1442, September 7, 2016." },
-    { "num": 47, "year": 2016, "authors": "S. H. El-Gohary, S. Eom, S. Y. Lee, and K. M. Byun*", "title": "Dispersion curve-based sensitivity engineering for enhanced surface plasmon resonance detection", "journal": "Optics Communications 370(1), 299-305, July 1, 2016." },
-    { "num": 46, "year": 2016, "authors": "K. Eom, C. Im, S. Hwang, S. Eom, T.-S. Kim, H. S. Jeong, K. H. Kim, K. M. Byun*, S. B. Jun*, and S. J. Kim*", "title": "Synergistic combination of near-infrared irradiation and targeted gold nanoheaters for enhanced photothermal neural stimulation", "journal": "Biomedical Optics Express 7(3), 1614-1625, March 1, 2016." },
-    { "num": 45, "year": 2015, "authors": "N.-H. Kim, H. T. Le, Y. Yang, K. M. Byun*, and T. W. Kim*", "title": "Modified DNA aptamer immobilization via Cu(I)-stabilizing ligand-assisted azide-alkyne cycloaddition for surface plasmon resonance measurement", "journal": "Bulletin of the Korean Chemical Society 36(11), 2601-2608, November 1, 2015." },
-    { "num": 44, "year": 2015, "authors": "M. Choi, N.-H. Kim, S. Eom, T. W. Kim, K. M. Byun*, and H.-H. Park*", "title": "Fabrication and characterization of gold nanocrown arrays on a gold film for a high-sensitivity surface plasmon resonance biosensor", "journal": "Thin Solid Films 587, 43-46, July 31, 2015." },
-    { "num": 43, "year": 2015, "authors": "N.-H. Kim, M. Choi, J. W. Leem, J. S. Yu, T. W. Kim, T. S. Kim, and K. M. Byun*", "title": "Improved biomolecular detection based on a plasmonic nanoporous gold film fabricated by oblique angle deposition", "journal": "Optics Express 23(14), 18777-18785, July 10, 2015." },
-    { "num": 42, "year": 2015, "authors": "S. H. Choi, K. M. Byun, and Y. L. Kim*", "title": "Excitation of multiple resonances in 1D Anderson localized systems for efficient light amplification", "journal": "Optics Letters 40(5), 847-850, March 1, 2015." },
-    { "num": 41, "year": 2015, "authors": "H. S. Jung, J. Han, J.-H. Lee, J. H. Lee, J. M. Choi, H.-S. Kweon, J. H. Han, J.-H. Kim*, K. M. Byun*, J. H. Jung*, C. Kang*, and J. S. Kim*", "title": "Enhanced NIR radiation-triggered hyperthermia by mitochondrial targeting", "journal": "Journal of the American Chemical Society 137(8), 3017-3023, February 6, 2015." },
-    { "num": 40, "year": 2014, "authors": "K. Eom, J. Kim, J. M. Choi, T. Kang, J. W. Chang, K. M. Byun*, S. B. Jun*, and S. J. Kim*", "title": "Enhanced infrared neural stimulation using localized surface plasmon resonance of gold nanorods", "journal": "Small 10(19), 3853-3857, October 15, 2014.", "badge": "Frontispiece" },
-    { "num": 39, "year": 2014, "authors": "S. H. El-Gohary, M. K. Metwally, S. Eom, S. H. Jeon, K. M. Byun*, and T.-S. Kim*", "title": "Design study on photoacoustic probe to detect prostate cancer using 3D Monte Carlo simulation and finite element method", "journal": "Biomedical Engineering Letters 4(3), 250-257, September 30, 2014." },
-    { "num": 38, "year": 2014, "authors": "N.-H. Kim, K. M. Byun*, S. Hwang, Y. Lee, and S. B. Jun", "title": "In vitro biocompatibility test of multi-layered plasmonic substrates with flint glasses and adhesion films", "journal": "Journal of the Optical Society of Korea 18(2), 174-179, April 25, 2014." },
-    { "num": 37, "year": 2014, "authors": "S. H. El-Gohary, J. M. Choi, N.-H. Kim, and K. M. Byun*", "title": "Plasmonic metal-dielectric-metal stack structure with subwavelength metallic gratings for improving sensor sensitivity and signal quality", "journal": "Applied Optics 53(10), 2152-2157, April 1, 2014." },
-    { "num": 36, "year": 2014, "authors": "J. M. Choi, K. Eom, S. Hwang, Y. Lee, S. B. Jun, K. M. Byun*, and S. J. Kim", "title": "Multi-color fluorescence imaging based on plasmonic wavelength selection and double illumination by white light", "journal": "Optics Express 22(5), 5977-5985, March 10, 2014." },
-    { "num": 35, "year": 2014, "authors": "N.-H. Kim, K. M. Byun*, S. H. Choi, and Y. L. Kim", "title": "Improvement of plasmonic field-matter interaction by subwavelength dielectric gratings", "journal": "Applied Physics B: Lasers and Optics 114(3), 347-353, March 1, 2014." },
-    { "num": 34, "year": 2014, "authors": "N.-H. Kim, T. W. Kim, K. M. Byun*, J. W. Leem, and J. S. Yu", "title": "How to avoid a negative shift in reflection-type surface plasmon resonance biosensors with metallic nanostructures", "journal": "Optics Express 22(4), 4723-4730, February 24, 2014." },
-    { "num": 33, "year": 2013, "authors": "H. S. Han, H. J. Jeon, S. Y. Hwang, Y. N. Lee, K. M. Byun, S. B. Jun, and T.-S. Kim*", "title": "Modulation in action potentials of rat hippocampal neurons measured on multi-channel electrodes during ultrasound stimulation", "journal": "Journal of Biomedical Engineering Research 34(4), 177-181, December 1, 2013." },
-    { "num": 32, "year": 2013, "authors": "S. H. El-Gohary, N.-H. Kim, and K. M. Byun*", "title": "Optical determination of thick graphene layer number based on surface plasmon resonance", "journal": "Journal of Nanophotonics 7(1), 073799, August 30, 2013." },
-    { "num": 31, "year": 2013, "authors": "W. K. Jung, N.-H. Kim, and K. M. Byun*", "title": "Development of a large-area plasmonic sensor substrate with dielectric subwavelength gratings using nanoimprint lithography", "journal": "Journal of Biomedical Nanotechnology 9(4), 685-688, April 1, 2013." },
-    { "num": 30, "year": 2012, "authors": "R. A. Awang, S. H. El-Gohary, N.-H. Kim, and K. M. Byun*", "title": "Enhancement of field-analyte interaction at metallic nanogap arrays for sensitive localized surface plasmon resonance detection", "journal": "Applied Optics 51(31), 7437-7442, November 1, 2012." },
-    { "num": 29, "year": 2012, "authors": "J.-C. Song, W. K. Jung, N.-H. Kim, and K. M. Byun*", "title": "Plasmonic wavelength splitter based on a large-area dielectric grating and white light illumination", "journal": "Optics Letters 37(18), 3915-3917, September 15, 2012." },
-    { "num": 28, "year": 2012, "authors": "W. K. Jung, N.-H. Kim, and K. M. Byun*", "title": "Numerical study on an application of subwavelength dielectric gratings for high-sensitivity plasmonic detection", "journal": "Applied Optics 51(20), 4722-4729, July 10, 2012." },
-    { "num": 27, "year": 2012, "authors": "K. M. Byun, N.-H. Kim, J. W. Leem, and J. S. Yu*", "title": "Enhanced surface plasmon resonance detection using porous ITO-gold hybrid substrates", "journal": "Applied Physics B: Lasers and Optics 107(3), 803-808, June 1, 2012." },
-    { "num": 26, "year": 2011, "authors": "N.-H. Kim, W. K. Jung, and K. M. Byun*", "title": "Correlation analysis between plasmon field distribution and sensitivity enhancement in reflection- and transmission-type localized surface plasmon resonance biosensors", "journal": "Applied Optics 50(25), 4982-4988, September 1, 2011." },
-    { "num": 25, "year": 2011, "authors": "W. K. Jung and K. M. Byun*", "title": "Fabrication of nanoscale plasmonic structures and their applications to photonic devices and biosensors", "journal": "Biomedical Engineering Letters 1(3), 153-162, August 31, 2011." },
-    { "num": 24, "year": 2011, "authors": "K. M. Byun, N.-H. Kim, Y. H. Ko, and J. S. Yu*", "title": "Enhanced surface plasmon resonance detection of DNA hybridization based on ZnO nanorod arrays", "journal": "Sensors and Actuators B: Chemical 155(1), 375-379, July 5, 2011." },
-    { "num": 23, "year": 2011, "authors": "S. M. Jang, D. Kim, S. H. Choi, K. M. Byun*, and S. J. Kim", "title": "Enhancement of localized surface plasmon resonance detection by incorporating metal-dielectric double-layered subwavelength gratings", "journal": "Applied Optics 50(18), 2846-2854, June 20, 2011.", "badge": "Top Downloaded" },
-    { "num": 22, "year": 2011, "authors": "S. A. Kim, S. Das, H. Lee, J. Kim, Y. M. Song, I. S. Kim, K. M. Byun, S. J. Hwang, and S. J. Kim*", "title": "Preliminary approach of real-time monitoring in vitro matrix mineralization based on surface plasmon resonance detection", "journal": "Biotechnology and Bioengineering 108(6), 1473-1478, June 1, 2011." },
-    { "num": 21, "year": 2011, "authors": "K. S. Lee, M. Lee, K. M. Byun*, and I. S. Lee*", "title": "Surface plasmon resonance biosensing based on target-responsive mobility switch of magnetic nanoparticles under magnetic fields", "journal": "Journal of Materials Chemistry 21(13), 5156-5162, March 1, 2011." },
-    { "num": 20, "year": 2011, "authors": "S. H. Choi, Y. L. Kim, and K. M. Byun*", "title": "Graphene-on-silver substrates for sensitive surface plasmon resonance imaging biosensors", "journal": "Optics Express 19(2), 458-466, January 17, 2011.", "badge": "Top Downloaded" },
-    { "num": 19, "year": 2010, "authors": "S. H. Choi and K. M. Byun*", "title": "Investigation on an application of silver substrates for sensitive surface plasmon resonance imaging detection", "journal": "Journal of the Optical Society of America A 27(10), 2229-2236, October 1, 2010." },
-    { "num": 18, "year": 2010, "authors": "S. A. Kim, K. M. Byun*, K. Kim, S. M. Jang, K. Ma, Y. Oh, D. Kim, S. G. Kim, M. L. Shuler, and S. J. Kim", "title": "Surface-enhanced localized surface plasmon resonance biosensing of avian influenza DNA hybridization using subwavelength metallic nanoarrays", "journal": "Nanotechnology 21(35), 355503, August 9, 2010." },
-    { "num": 17, "year": 2010, "authors": "S. H. Choi, S. J. Kim, and K. M. Byun*", "title": "Characteristics of light emission from surface plasmons based on rectangular silver gratings", "journal": "Optics Communications 283(14), 2961-2966, July 15, 2010." },
-    { "num": 16, "year": 2010, "authors": "K. M. Byun*", "title": "Development of nanostructured plasmonic substrates for enhanced optical biosensing", "journal": "Journal of the Optical Society of Korea 14(2), 65-76, June, 2010.", "badge": "Invited Paper" },
-    { "num": 15, "year": 2009, "authors": "S. A. Kim, S. J. Kim*, S. H. Lee, T. H. Park, K. M. Byun, S. G. Kim, and M. L. Shuler", "title": "Detection of avian influenza-DNA hybridization using wavelength-scanning surface plasmon resonance biosensor", "journal": "Journal of the Optical Society of Korea 13(3), 392-397, September 1, 2009." },
-    { "num": 14, "year": 2009, "authors": "K. Kim, D. J. Kim, S. Moon, D. Kim*, and K. M. Byun", "title": "Localized surface plasmon resonance detection of layered biointeractions on metallic subwavelength nanogratings", "journal": "Nanotechnology 20(31), 315501, August 5, 2009." },
-    { "num": 13, "year": 2009, "authors": "S. H. Choi, S. J. Kim, and K. M. Byun*", "title": "Design study for transmission improvement of resonant surface plasmons using dielectric diffraction gratings", "journal": "Applied Optics 48(15), 2924-2931, May 15, 2009." },
-    { "num": 12, "year": 2009, "authors": "K. M. Byun, S. M. Jang, S. J. Kim, and D. Kim*", "title": "Effect of target localization on the sensitivity of a localized surface plasmon resonance biosensor based on subwavelength nanostructures", "journal": "Journal of the Optical Society of America A 26(4), 1027-1034, April 1, 2009." },
-    { "num": 11, "year": 2008, "authors": "K. M. Byun, S. J. Yoon, and D. Kim*", "title": "Effect of surface roughness on the extinction-based localized surface plasmon resonance biosensors", "journal": "Applied Optics 47(31), 5886-5892, November 1, 2008." },
-    { "num": 10, "year": 2008, "authors": "K. M. Byun, M. L. Shuler, S. J. Kim, S. J. Yoon, and D. Kim*", "title": "Sensitivity enhancement of surface plasmon resonance imaging using periodic metallic nanowires", "journal": "Journal of Lightwave Technology 26(11), 1472-1478, June 1, 2008." },
-    { "num": 9, "year": 2008, "authors": "Research Highlights", "title": "Plasmonic sensing: What a nerve", "journal": "Nature Photonics 2, 264, May 15, 2008.", "badge": "Nature Photonics Highlight" },
-    { "num": 8, "year": 2008, "authors": "S. A. Kim, K. M. Byun, J. Lee, J. H. Kim, D.-G. A. Kim, H. Bacc, M. L. Shuler, and S. J. Kim*", "title": "Optical measurement of neural activity using surface plasmon resonance", "journal": "Optics Letters 33(9), 914-916, May 1, 2008." },
-    { "num": 7, "year": 2007, "authors": "K. M. Byun, S. J. Kim, and D. Kim*", "title": "Grating-coupled transmission type surface plasmon resonance sensors based on dielectric and metallic gratings", "journal": "Applied Optics 46(23), 5703-5708, August 8, 2007." },
-    { "num": 6, "year": 2007, "authors": "K. M. Byun, S. J. Yoon, D. Kim*, and S. J. Kim", "title": "Experimental study of sensitivity enhancement in surface plasmon resonance biosensors by use of periodic metallic nanowires", "journal": "Optics Letters 32(13), 1902-1904, July 1, 2007." },
-    { "num": 5, "year": 2007, "authors": "S. K. An, S. Park, S. B. Jun, C. J. Lee, K. M. Byun, J. H. Sung, B. S. Wilson, S. J. Rebscher, S. H. Oh, and S. J. Kim*", "title": "Design for a simplified cochlear implant system", "journal": "IEEE Transactions on Biomedical Engineering 54(6), 973-982, June 1, 2007." },
-    { "num": 4, "year": 2007, "authors": "K. M. Byun, S. J. Yoon, D. Kim*, and S. J. Kim", "title": "Sensitivity analysis of a nanowire-based surface plasmon resonance biosensor in the presence of surface roughness", "journal": "Journal of the Optical Society of America A 24(2), 522-529, February 1, 2007." },
-    { "num": 3, "year": 2006, "authors": "K. M. Byun, D. Kim*, and S. J. Kim", "title": "Investigation of the profile effect on the sensitivity enhancement of nanowire-mediated localized surface plasmon resonance biosensors", "journal": "Sensors and Actuators B: Chemical 117(2), 401-407, October 12, 2006." },
-    { "num": 2, "year": 2006, "authors": "K. M. Byun, S. J. Kim, and D. Kim*", "title": "Profile effect on the feasibility of extinction based localized surface plasmon resonance biosensors with metallic nanowires", "journal": "Applied Optics 45(14), 3382-3389, May 3, 2006." },
-    { "num": 1, "year": 2005, "authors": "K. M. Byun, S. J. Kim, and D. Kim*", "title": "Design study of highly sensitive nanowire-enhanced surface plasmon resonance biosensors using rigorous coupled wave analysis", "journal": "Optics Express 13(10), 3737-3742, May 16, 2005." }
+    {
+      "num": 74,
+      "year": 2026,
+      "title": "Stretchable electronic skin for human–robot interaction using chitosan–glycerol substrate upcycled from exoskeletons of Tenebrio molitor larvae",
+      "authors": "G. Yu, S.-W. Kim, K.-T. Seo, D. Yoo, M. C. R. Ebner, K. M. Byun*, Y.-S. Seok*, and S. H. Choi*",
+      "journal": "Scientific Reports 16, 40433, November 30, 2026.",
+      "badge": "",
+      "customFields": []
+    },
+    {
+      "num": 73,
+      "year": 2026,
+      "authors": "K. Eom and K. M. Byun*",
+      "title": "Advanced non-invasive brain neuromodulation: A comprehensive review of electric, magnetic, ultrasonic, and optical modalities",
+      "journal": "Biomedical Engineering Letters 16(5), 1095-1116, July 13, 2026."
+    },
+    {
+      "num": 72,
+      "year": 2026,
+      "authors": "H. J. Kwon, H. Son, S. H. Choi*, and K. M. Byun*",
+      "title": "Synergistic combination of convective self-assembly and hollow core fiber for sensitive SERS detection of glucose molecules",
+      "journal": "Biomedical Optics Express 17(6), 3016-3025, June 1, 2026."
+    },
+    {
+      "num": 71,
+      "year": 2026,
+      "authors": "M. C. R. Ebner, S.-W. Kim, G. Yu, E. Ackah, H.-W. Jeong, K. M. Byun*, Y.-S. Seok, and S. H. Choi*",
+      "title": "Design and fabrication of a chitosan-based diaphragm digital stethoscope for heart sound acquisition",
+      "journal": "Micromachines 17(5), 555, April 30, 2026."
+    },
+    {
+      "num": 70,
+      "year": 2026,
+      "authors": "J. W. Ahn, G. Y. Yu, S.-W. Kim, Y.-S. Seok, K. M. Byun*, and S. H. Choi*",
+      "title": "A Cheonjiin layout mental speller: Developing a simple and cost-effective EEG-based brain–computer interface system",
+      "journal": "Sensors 26(7), 2265, April 7, 2026."
+    },
+    {
+      "num": 69,
+      "year": 2025,
+      "authors": "W. Kim, W. J. Kim, H. Lee, G.-J. Lee, K. M. Byun, T. Joo, Y.-H. Kim*, S. W. Moon*, and S. Choi*",
+      "title": "Spontaneous formation of plasmonic nanoparticles by transition metal dischalcogenides for SERS biosensing with deep learning analysis",
+      "journal": "Sensors and Actuators B: Chemical 441, 138056, October 15, 2025."
+    },
+    {
+      "num": 68,
+      "year": 2025,
+      "authors": "S. N. Paing, F. Zaman, J. Rehman, K. M. Byun, J. Cho, T. Q. Duong, and H. Shin*",
+      "title": "Counterfactual quantum protocols for dialogue, teleportation, and comparison",
+      "journal": "IEEE Transactions on Communications 73(2), 874-888, February 1, 2025."
+    },
+    {
+      "num": 67,
+      "year": 2024,
+      "authors": "E. E. Nettey-Oppong, A. Ali*, J. Ahn, R. Muhammad, H. J. Lee, H.-W. Jeong, K. M. Byun*, and S. H. Choi*",
+      "title": "Development of a 3D printing-enabled cost-effective multimodal Raman probe with high signal-to-noise ratio Raman spectrum measurements",
+      "journal": "ACS Omega 9(42), 42822-42838, September 20, 2024.",
+      "badge": "Cover Image"
+    },
+    {
+      "num": 66,
+      "year": 2024,
+      "authors": "H. J. Kwon, Y. J. Cho, K. M. Yuk, J. Lee, S. H. Choi*, and K. M. Byun*",
+      "title": "Development of nanogap-rich hybrid gold nanostructures by use of two non-lithographic deposition techniques for a sensitive and reliable SERS biosensor",
+      "journal": "Biomedical Engineering Letters 14(4), 859-866, May 29, 2024."
+    },
+    {
+      "num": 65,
+      "year": 2023,
+      "authors": "R. Muhammad, K. T. Htun, E. E. Nettey-Oppong, A. Ali, D. K. Jeon, H. W. Jeong, K. M. Byun*, and S. H. Choi*",
+      "title": "Pulse oximetry imaging system using spatially uniform dual wavelength illumination",
+      "journal": "Sensors 23(7), 3723, April 4, 2023."
+    },
+    {
+      "num": 64,
+      "year": 2023,
+      "authors": "E. Effah, E. E. Nettey-Oppong, A. Ali, K. M. Byun*, and S. H. Choi*",
+      "title": "Tunable metasurfaces based on mechanically deformable polymeric substrates",
+      "journal": "Photonics 10(2), 119, January 23, 2023."
+    },
+    {
+      "num": 63,
+      "year": 2022,
+      "authors": "T. Kang, Y. Cho, K. M. Yuk, C. Y. Yu, S. H. Choi*, and K. M. Byun*",
+      "title": "Fabrication and characterization of novel silk fiber-optic SERS sensor with uniform assembly of gold nanoparticles",
+      "journal": "Sensors 22(22), 9012, November 21, 2022."
+    },
+    {
+      "num": 62,
+      "year": 2022,
+      "authors": "A. Ali, E. E. Nettey-Oppong, E. Effah, C. Y. Yu, R. Muhammad, T. A. Soomro, K. M. Byun*, and S. H. Choi*",
+      "title": "Miniaturized Raman instruments for SERS-based point-of-care testing on respiratory viruses",
+      "journal": "Biosensors-Basel 12(8), 590, August 2, 2022."
+    },
+    {
+      "num": 61,
+      "year": 2022,
+      "authors": "J. H. Choi, M. Choi, T. S. Ho, S. Kim, S. Choi, S. H. Choi*, and K. M. Byun*",
+      "title": "Biological SERS-active sensor platform based on flexible silk fibroin film and gold nanoislands",
+      "journal": "Optics Express 30(5), 7782-7792, February 28, 2022."
+    },
+    {
+      "num": 60,
+      "year": 2021,
+      "authors": "J. H. Choi, M. Choi, T. Kang, T. S. Ho, S. H. Choi*, and K. M. Byun*",
+      "title": "Combination of porous silk fibroin substrate and gold nanocracks as a novel SERS platform for a high-sensitivity biosensor",
+      "journal": "Biosensors-Basel 11(11), 441, November 6, 2021."
+    },
+    {
+      "num": 59,
+      "year": 2021,
+      "authors": "M. Choi, T. Kang, S. H. Choi, and K. M. Byun*",
+      "title": "Dual modal plasmonic substrates based on convective self-assembly technique for enhancement in SERS and LSPR detection",
+      "journal": "Optics Express 29(4), 6179-6187, February 15, 2021."
+    },
+    {
+      "num": 58,
+      "year": 2020,
+      "authors": "M. Choi, S. Kim, S. H. Choi, H.-H. Park*, and K. M. Byun*",
+      "title": "Highly reliable SERS substrate based on plasmonic hybrid coupling between gold nanoislands and periodic nanopillar arrays",
+      "journal": "Optics Express 28(3), 3598-3606, February 1, 2020."
+    },
+    {
+      "num": 57,
+      "year": 2019,
+      "authors": "S. H. Choi and K. M. Byun*",
+      "title": "Naturally occurring order-disorder duality in photonic structures of the Haliotis fulgens abalone shell",
+      "journal": "Optical Materials Express 9(5), 2206-2215, May 1, 2019."
+    },
+    {
+      "num": 56,
+      "year": 2019,
+      "authors": "N.-H. Kim, M. Choi, T. W. Kim, W. Choi, S. Y. Park, and K. M. Byun*",
+      "title": "Sensitivity and stability enhancement of surface plasmon resonance biosensor based on a large-area Ag/MoS2 substrate",
+      "journal": "Sensors 19(8), 1894, April 21, 2019."
+    },
+    {
+      "num": 55,
+      "year": 2018,
+      "authors": "K. Eom, K. M. Byun, S. B. Jun, S. J. Kim, and J. Lee*",
+      "title": "Theoretical study on gold nanorod-enhanced near-infrared neural stimulation",
+      "journal": "Biophysical Journal 115(8), 1481-1497, October 16, 2018."
+    },
+    {
+      "num": 54,
+      "year": 2018,
+      "authors": "N.-H. Kim, S. Kim, M. Choi, H.-H. Park, N. H. Kim, S. Y. Park, K. M. Byun*, and S. Y. Lee*",
+      "title": "Combination of periodic hybrid nanopillar arrays and gold nanorods for improving detection performance of surface-enhanced Raman spectroscopy",
+      "journal": "Sensors and Actuators B: Chemical 258, 18-24, April 1, 2018."
+    },
+    {
+      "num": 53,
+      "year": 2018,
+      "authors": "S. H. Choi, K. M. Byun, and Y. L. Kim*",
+      "title": "Lasing interactions disclose hidden modes of necklace states in the Anderson localized regime",
+      "journal": "ACS Photonics 5(3), 881-889, March 1, 2018."
+    },
+    {
+      "num": 52,
+      "year": 2018,
+      "authors": "J. M. Kim, S. Kim, S. W. Hwang, C. Kim, D. H. Shin, J. H. Kim, C. W. Jang, S. S. Kang, E. Hwang, S.-H. Choi*, S. H. El-Gohary, and K. M. Byun",
+      "title": "Strong enhancement of emission efficiency in GaN light-emitting diodes by plasmon-coupled light amplification of graphene",
+      "journal": "Nanotechnology 29(5), 055201, February 2, 2018."
+    },
+    {
+      "num": 51,
+      "year": 2017,
+      "authors": "S. Kim, S. H. Lee, S. Y. Min, K. M. Byun*, and S. Y. Lee*",
+      "title": "Dual modal cancer detection based on optical pH sensing and Raman spectroscopy",
+      "journal": "Journal of Biomedical Optics 22(10), 105002, October 12, 2017."
+    },
+    {
+      "num": 50,
+      "year": 2017,
+      "authors": "K. Eom, S. Hwang, S. Yun, K. M. Byun*, S. B. Jun*, and S. J. Kim*",
+      "title": "Photothermal activation of astrocyte cells using localized surface plasmon resonance of gold nanorods",
+      "journal": "Journal of Biophotonics 10(4), 486-493, April 1, 2017."
+    },
+    {
+      "num": 49,
+      "year": 2017,
+      "authors": "S. Kim, K. M. Byun*, and S. Y. Lee*",
+      "title": "Influence of water content on Raman spectroscopy characterization of skin sample",
+      "journal": "Biomedical Optics Express 8(2), 1130-1138, February 1, 2017."
+    },
+    {
+      "num": 48,
+      "year": 2016,
+      "authors": "S. H. El-Gohary, M. Choi, Y. L. Kim*, and K. M. Byun*",
+      "title": "Dispersion curve engineering of TiO2/silver hybrid substrates for enhanced surface plasmon resonance detection",
+      "journal": "Sensors 16(9), 1442, September 7, 2016."
+    },
+    {
+      "num": 47,
+      "year": 2016,
+      "authors": "S. H. El-Gohary, S. Eom, S. Y. Lee, and K. M. Byun*",
+      "title": "Dispersion curve-based sensitivity engineering for enhanced surface plasmon resonance detection",
+      "journal": "Optics Communications 370(1), 299-305, July 1, 2016."
+    },
+    {
+      "num": 46,
+      "year": 2016,
+      "authors": "K. Eom, C. Im, S. Hwang, S. Eom, T.-S. Kim, H. S. Jeong, K. H. Kim, K. M. Byun*, S. B. Jun*, and S. J. Kim*",
+      "title": "Synergistic combination of near-infrared irradiation and targeted gold nanoheaters for enhanced photothermal neural stimulation",
+      "journal": "Biomedical Optics Express 7(3), 1614-1625, March 1, 2016."
+    },
+    {
+      "num": 45,
+      "year": 2015,
+      "authors": "N.-H. Kim, H. T. Le, Y. Yang, K. M. Byun*, and T. W. Kim*",
+      "title": "Modified DNA aptamer immobilization via Cu(I)-stabilizing ligand-assisted azide-alkyne cycloaddition for surface plasmon resonance measurement",
+      "journal": "Bulletin of the Korean Chemical Society 36(11), 2601-2608, November 1, 2015."
+    },
+    {
+      "num": 44,
+      "year": 2015,
+      "authors": "M. Choi, N.-H. Kim, S. Eom, T. W. Kim, K. M. Byun*, and H.-H. Park*",
+      "title": "Fabrication and characterization of gold nanocrown arrays on a gold film for a high-sensitivity surface plasmon resonance biosensor",
+      "journal": "Thin Solid Films 587, 43-46, July 31, 2015."
+    },
+    {
+      "num": 43,
+      "year": 2015,
+      "authors": "N.-H. Kim, M. Choi, J. W. Leem, J. S. Yu, T. W. Kim, T. S. Kim, and K. M. Byun*",
+      "title": "Improved biomolecular detection based on a plasmonic nanoporous gold film fabricated by oblique angle deposition",
+      "journal": "Optics Express 23(14), 18777-18785, July 10, 2015."
+    },
+    {
+      "num": 42,
+      "year": 2015,
+      "authors": "S. H. Choi, K. M. Byun, and Y. L. Kim*",
+      "title": "Excitation of multiple resonances in 1D Anderson localized systems for efficient light amplification",
+      "journal": "Optics Letters 40(5), 847-850, March 1, 2015."
+    },
+    {
+      "num": 41,
+      "year": 2015,
+      "authors": "H. S. Jung, J. Han, J.-H. Lee, J. H. Lee, J. M. Choi, H.-S. Kweon, J. H. Han, J.-H. Kim*, K. M. Byun*, J. H. Jung*, C. Kang*, and J. S. Kim*",
+      "title": "Enhanced NIR radiation-triggered hyperthermia by mitochondrial targeting",
+      "journal": "Journal of the American Chemical Society 137(8), 3017-3023, February 6, 2015."
+    },
+    {
+      "num": 40,
+      "year": 2014,
+      "authors": "K. Eom, J. Kim, J. M. Choi, T. Kang, J. W. Chang, K. M. Byun*, S. B. Jun*, and S. J. Kim*",
+      "title": "Enhanced infrared neural stimulation using localized surface plasmon resonance of gold nanorods",
+      "journal": "Small 10(19), 3853-3857, October 15, 2014.",
+      "badge": "Frontispiece"
+    },
+    {
+      "num": 39,
+      "year": 2014,
+      "authors": "S. H. El-Gohary, M. K. Metwally, S. Eom, S. H. Jeon, K. M. Byun*, and T.-S. Kim*",
+      "title": "Design study on photoacoustic probe to detect prostate cancer using 3D Monte Carlo simulation and finite element method",
+      "journal": "Biomedical Engineering Letters 4(3), 250-257, September 30, 2014."
+    },
+    {
+      "num": 38,
+      "year": 2014,
+      "authors": "N.-H. Kim, K. M. Byun*, S. Hwang, Y. Lee, and S. B. Jun",
+      "title": "In vitro biocompatibility test of multi-layered plasmonic substrates with flint glasses and adhesion films",
+      "journal": "Journal of the Optical Society of Korea 18(2), 174-179, April 25, 2014."
+    },
+    {
+      "num": 37,
+      "year": 2014,
+      "authors": "S. H. El-Gohary, J. M. Choi, N.-H. Kim, and K. M. Byun*",
+      "title": "Plasmonic metal-dielectric-metal stack structure with subwavelength metallic gratings for improving sensor sensitivity and signal quality",
+      "journal": "Applied Optics 53(10), 2152-2157, April 1, 2014."
+    },
+    {
+      "num": 36,
+      "year": 2014,
+      "authors": "J. M. Choi, K. Eom, S. Hwang, Y. Lee, S. B. Jun, K. M. Byun*, and S. J. Kim",
+      "title": "Multi-color fluorescence imaging based on plasmonic wavelength selection and double illumination by white light",
+      "journal": "Optics Express 22(5), 5977-5985, March 10, 2014."
+    },
+    {
+      "num": 35,
+      "year": 2014,
+      "authors": "N.-H. Kim, K. M. Byun*, S. H. Choi, and Y. L. Kim",
+      "title": "Improvement of plasmonic field-matter interaction by subwavelength dielectric gratings",
+      "journal": "Applied Physics B: Lasers and Optics 114(3), 347-353, March 1, 2014."
+    },
+    {
+      "num": 34,
+      "year": 2014,
+      "authors": "N.-H. Kim, T. W. Kim, K. M. Byun*, J. W. Leem, and J. S. Yu",
+      "title": "How to avoid a negative shift in reflection-type surface plasmon resonance biosensors with metallic nanostructures",
+      "journal": "Optics Express 22(4), 4723-4730, February 24, 2014."
+    },
+    {
+      "num": 33,
+      "year": 2013,
+      "authors": "H. S. Han, H. J. Jeon, S. Y. Hwang, Y. N. Lee, K. M. Byun, S. B. Jun, and T.-S. Kim*",
+      "title": "Modulation in action potentials of rat hippocampal neurons measured on multi-channel electrodes during ultrasound stimulation",
+      "journal": "Journal of Biomedical Engineering Research 34(4), 177-181, December 1, 2013."
+    },
+    {
+      "num": 32,
+      "year": 2013,
+      "authors": "S. H. El-Gohary, N.-H. Kim, and K. M. Byun*",
+      "title": "Optical determination of thick graphene layer number based on surface plasmon resonance",
+      "journal": "Journal of Nanophotonics 7(1), 073799, August 30, 2013."
+    },
+    {
+      "num": 31,
+      "year": 2013,
+      "authors": "W. K. Jung, N.-H. Kim, and K. M. Byun*",
+      "title": "Development of a large-area plasmonic sensor substrate with dielectric subwavelength gratings using nanoimprint lithography",
+      "journal": "Journal of Biomedical Nanotechnology 9(4), 685-688, April 1, 2013."
+    },
+    {
+      "num": 30,
+      "year": 2012,
+      "authors": "R. A. Awang, S. H. El-Gohary, N.-H. Kim, and K. M. Byun*",
+      "title": "Enhancement of field-analyte interaction at metallic nanogap arrays for sensitive localized surface plasmon resonance detection",
+      "journal": "Applied Optics 51(31), 7437-7442, November 1, 2012."
+    },
+    {
+      "num": 29,
+      "year": 2012,
+      "authors": "J.-C. Song, W. K. Jung, N.-H. Kim, and K. M. Byun*",
+      "title": "Plasmonic wavelength splitter based on a large-area dielectric grating and white light illumination",
+      "journal": "Optics Letters 37(18), 3915-3917, September 15, 2012."
+    },
+    {
+      "num": 28,
+      "year": 2012,
+      "authors": "W. K. Jung, N.-H. Kim, and K. M. Byun*",
+      "title": "Numerical study on an application of subwavelength dielectric gratings for high-sensitivity plasmonic detection",
+      "journal": "Applied Optics 51(20), 4722-4729, July 10, 2012."
+    },
+    {
+      "num": 27,
+      "year": 2012,
+      "authors": "K. M. Byun, N.-H. Kim, J. W. Leem, and J. S. Yu*",
+      "title": "Enhanced surface plasmon resonance detection using porous ITO-gold hybrid substrates",
+      "journal": "Applied Physics B: Lasers and Optics 107(3), 803-808, June 1, 2012."
+    },
+    {
+      "num": 26,
+      "year": 2011,
+      "authors": "N.-H. Kim, W. K. Jung, and K. M. Byun*",
+      "title": "Correlation analysis between plasmon field distribution and sensitivity enhancement in reflection- and transmission-type localized surface plasmon resonance biosensors",
+      "journal": "Applied Optics 50(25), 4982-4988, September 1, 2011."
+    },
+    {
+      "num": 25,
+      "year": 2011,
+      "authors": "W. K. Jung and K. M. Byun*",
+      "title": "Fabrication of nanoscale plasmonic structures and their applications to photonic devices and biosensors",
+      "journal": "Biomedical Engineering Letters 1(3), 153-162, August 31, 2011."
+    },
+    {
+      "num": 24,
+      "year": 2011,
+      "authors": "K. M. Byun, N.-H. Kim, Y. H. Ko, and J. S. Yu*",
+      "title": "Enhanced surface plasmon resonance detection of DNA hybridization based on ZnO nanorod arrays",
+      "journal": "Sensors and Actuators B: Chemical 155(1), 375-379, July 5, 2011."
+    },
+    {
+      "num": 23,
+      "year": 2011,
+      "authors": "S. M. Jang, D. Kim, S. H. Choi, K. M. Byun*, and S. J. Kim",
+      "title": "Enhancement of localized surface plasmon resonance detection by incorporating metal-dielectric double-layered subwavelength gratings",
+      "journal": "Applied Optics 50(18), 2846-2854, June 20, 2011.",
+      "badge": "Top Downloaded"
+    },
+    {
+      "num": 22,
+      "year": 2011,
+      "authors": "S. A. Kim, S. Das, H. Lee, J. Kim, Y. M. Song, I. S. Kim, K. M. Byun, S. J. Hwang, and S. J. Kim*",
+      "title": "Preliminary approach of real-time monitoring in vitro matrix mineralization based on surface plasmon resonance detection",
+      "journal": "Biotechnology and Bioengineering 108(6), 1473-1478, June 1, 2011."
+    },
+    {
+      "num": 21,
+      "year": 2011,
+      "authors": "K. S. Lee, M. Lee, K. M. Byun*, and I. S. Lee*",
+      "title": "Surface plasmon resonance biosensing based on target-responsive mobility switch of magnetic nanoparticles under magnetic fields",
+      "journal": "Journal of Materials Chemistry 21(13), 5156-5162, March 1, 2011."
+    },
+    {
+      "num": 20,
+      "year": 2011,
+      "authors": "S. H. Choi, Y. L. Kim, and K. M. Byun*",
+      "title": "Graphene-on-silver substrates for sensitive surface plasmon resonance imaging biosensors",
+      "journal": "Optics Express 19(2), 458-466, January 17, 2011.",
+      "badge": "Top Downloaded"
+    },
+    {
+      "num": 19,
+      "year": 2010,
+      "authors": "S. H. Choi and K. M. Byun*",
+      "title": "Investigation on an application of silver substrates for sensitive surface plasmon resonance imaging detection",
+      "journal": "Journal of the Optical Society of America A 27(10), 2229-2236, October 1, 2010."
+    },
+    {
+      "num": 18,
+      "year": 2010,
+      "authors": "S. A. Kim, K. M. Byun*, K. Kim, S. M. Jang, K. Ma, Y. Oh, D. Kim, S. G. Kim, M. L. Shuler, and S. J. Kim",
+      "title": "Surface-enhanced localized surface plasmon resonance biosensing of avian influenza DNA hybridization using subwavelength metallic nanoarrays",
+      "journal": "Nanotechnology 21(35), 355503, August 9, 2010."
+    },
+    {
+      "num": 17,
+      "year": 2010,
+      "authors": "S. H. Choi, S. J. Kim, and K. M. Byun*",
+      "title": "Characteristics of light emission from surface plasmons based on rectangular silver gratings",
+      "journal": "Optics Communications 283(14), 2961-2966, July 15, 2010."
+    },
+    {
+      "num": 16,
+      "year": 2010,
+      "authors": "K. M. Byun*",
+      "title": "Development of nanostructured plasmonic substrates for enhanced optical biosensing",
+      "journal": "Journal of the Optical Society of Korea 14(2), 65-76, June, 2010.",
+      "badge": "Invited Paper"
+    },
+    {
+      "num": 15,
+      "year": 2009,
+      "authors": "S. A. Kim, S. J. Kim*, S. H. Lee, T. H. Park, K. M. Byun, S. G. Kim, and M. L. Shuler",
+      "title": "Detection of avian influenza-DNA hybridization using wavelength-scanning surface plasmon resonance biosensor",
+      "journal": "Journal of the Optical Society of Korea 13(3), 392-397, September 1, 2009."
+    },
+    {
+      "num": 14,
+      "year": 2009,
+      "authors": "K. Kim, D. J. Kim, S. Moon, D. Kim*, and K. M. Byun",
+      "title": "Localized surface plasmon resonance detection of layered biointeractions on metallic subwavelength nanogratings",
+      "journal": "Nanotechnology 20(31), 315501, August 5, 2009."
+    },
+    {
+      "num": 13,
+      "year": 2009,
+      "authors": "S. H. Choi, S. J. Kim, and K. M. Byun*",
+      "title": "Design study for transmission improvement of resonant surface plasmons using dielectric diffraction gratings",
+      "journal": "Applied Optics 48(15), 2924-2931, May 15, 2009."
+    },
+    {
+      "num": 12,
+      "year": 2009,
+      "authors": "K. M. Byun, S. M. Jang, S. J. Kim, and D. Kim*",
+      "title": "Effect of target localization on the sensitivity of a localized surface plasmon resonance biosensor based on subwavelength nanostructures",
+      "journal": "Journal of the Optical Society of America A 26(4), 1027-1034, April 1, 2009."
+    },
+    {
+      "num": 11,
+      "year": 2008,
+      "authors": "K. M. Byun, S. J. Yoon, and D. Kim*",
+      "title": "Effect of surface roughness on the extinction-based localized surface plasmon resonance biosensors",
+      "journal": "Applied Optics 47(31), 5886-5892, November 1, 2008."
+    },
+    {
+      "num": 10,
+      "year": 2008,
+      "authors": "K. M. Byun, M. L. Shuler, S. J. Kim, S. J. Yoon, and D. Kim*",
+      "title": "Sensitivity enhancement of surface plasmon resonance imaging using periodic metallic nanowires",
+      "journal": "Journal of Lightwave Technology 26(11), 1472-1478, June 1, 2008."
+    },
+    {
+      "num": 9,
+      "year": 2008,
+      "authors": "Research Highlights",
+      "title": "Plasmonic sensing: What a nerve",
+      "journal": "Nature Photonics 2, 264, May 15, 2008.",
+      "badge": "Nature Photonics Highlight"
+    },
+    {
+      "num": 8,
+      "year": 2008,
+      "authors": "S. A. Kim, K. M. Byun, J. Lee, J. H. Kim, D.-G. A. Kim, H. Bacc, M. L. Shuler, and S. J. Kim*",
+      "title": "Optical measurement of neural activity using surface plasmon resonance",
+      "journal": "Optics Letters 33(9), 914-916, May 1, 2008."
+    },
+    {
+      "num": 7,
+      "year": 2007,
+      "authors": "K. M. Byun, S. J. Kim, and D. Kim*",
+      "title": "Grating-coupled transmission type surface plasmon resonance sensors based on dielectric and metallic gratings",
+      "journal": "Applied Optics 46(23), 5703-5708, August 8, 2007."
+    },
+    {
+      "num": 6,
+      "year": 2007,
+      "authors": "K. M. Byun, S. J. Yoon, D. Kim*, and S. J. Kim",
+      "title": "Experimental study of sensitivity enhancement in surface plasmon resonance biosensors by use of periodic metallic nanowires",
+      "journal": "Optics Letters 32(13), 1902-1904, July 1, 2007."
+    },
+    {
+      "num": 5,
+      "year": 2007,
+      "authors": "S. K. An, S. Park, S. B. Jun, C. J. Lee, K. M. Byun, J. H. Sung, B. S. Wilson, S. J. Rebscher, S. H. Oh, and S. J. Kim*",
+      "title": "Design for a simplified cochlear implant system",
+      "journal": "IEEE Transactions on Biomedical Engineering 54(6), 973-982, June 1, 2007."
+    },
+    {
+      "num": 4,
+      "year": 2007,
+      "authors": "K. M. Byun, S. J. Yoon, D. Kim*, and S. J. Kim",
+      "title": "Sensitivity analysis of a nanowire-based surface plasmon resonance biosensor in the presence of surface roughness",
+      "journal": "Journal of the Optical Society of America A 24(2), 522-529, February 1, 2007."
+    },
+    {
+      "num": 3,
+      "year": 2006,
+      "authors": "K. M. Byun, D. Kim*, and S. J. Kim",
+      "title": "Investigation of the profile effect on the sensitivity enhancement of nanowire-mediated localized surface plasmon resonance biosensors",
+      "journal": "Sensors and Actuators B: Chemical 117(2), 401-407, October 12, 2006."
+    },
+    {
+      "num": 2,
+      "year": 2006,
+      "authors": "K. M. Byun, S. J. Kim, and D. Kim*",
+      "title": "Profile effect on the feasibility of extinction based localized surface plasmon resonance biosensors with metallic nanowires",
+      "journal": "Applied Optics 45(14), 3382-3389, May 3, 2006."
+    },
+    {
+      "num": 1,
+      "year": 2005,
+      "authors": "K. M. Byun, S. J. Kim, and D. Kim*",
+      "title": "Design study of highly sensitive nanowire-enhanced surface plasmon resonance biosensors using rigorous coupled wave analysis",
+      "journal": "Optics Express 13(10), 3737-3742, May 16, 2005."
+    }
   ]
 }
